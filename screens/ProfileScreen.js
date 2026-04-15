@@ -93,12 +93,12 @@ const ProfileInfo = () => (
     </View>
 
     {/* Name and Bio */}
-    <Text style={styles.displayName}>Bablu bhaiya </Text>
+    <Text style={styles.displayName}>Aryaman Kanoi </Text>
     <Text style={styles.bio}>📱 React Native Developer</Text>
     <Text style={styles.bio}>🎓 Student | Learning to build cool apps</Text>
     <Text
       style={styles.bioLink}
-      onPress={() => Linking.openURL('https://github.com/Krishnendu-ux')}
+      onPress={() => Linking.openURL('https://github.com/aryamankanoirvu')}
     >
       🔗 github.com
     </Text>
