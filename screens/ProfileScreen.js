@@ -53,7 +53,7 @@ const HIGHLIGHTS = [
 const ProfileHeader = () => (
   <View style={styles.topBar}>
     <View style={styles.usernameRow}>
-      <Text style={styles.usernameTop}>bablubhaiya110</Text>
+      <Text style={styles.usernameTop}>Aryaman_Kanoi</Text>
       <ChevronDown color="#ffffff" size={16} />
     </View>
     <View style={styles.topBarIcons}>
